@@ -1,0 +1,52 @@
+/* Importar la fuente Nunito */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap');
+
+:root {
+  font-family: "Nunito", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #3E3E3E;
+
+  background: linear-gradient(
+    135deg,
+    #FFF7F5,
+    #FDECEF,
+    #FFF9FB
+  );
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  min-height:100vh;
+
+  background: linear-gradient(
+    135deg,
+    #FFF7F5,
+    #FDECEF,
+    #FFF9FB
+  );
+
+  color:#3E3E3E;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:40px;
+}
+
+button{
+  font-family:"Nunito",sans-serif;
+}
